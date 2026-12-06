@@ -1,0 +1,115 @@
+{
+  "passed": 12,
+  "failed": 0,
+  "cases": [
+    {
+      "case": "historical completion",
+      "expected": "evidence",
+      "actual": "evidence",
+      "values": [
+        7
+      ],
+      "passed": true
+    },
+    {
+      "case": "current conflict",
+      "expected": "conflict",
+      "actual": "conflict",
+      "values": [
+        11,
+        12
+      ],
+      "passed": true
+    },
+    {
+      "case": "scope isolation",
+      "expected": "evidence",
+      "actual": "evidence",
+      "values": [
+        18
+      ],
+      "passed": true
+    },
+    {
+      "case": "ambiguous scope",
+      "expected": "clarify",
+      "actual": "clarify",
+      "values": [
+        11,
+        12,
+        18
+      ],
+      "passed": true
+    },
+    {
+      "case": "bilingual retrieval",
+      "expected": "evidence",
+      "actual": "evidence",
+      "values": [
+        70000
+      ],
+      "passed": true
+    },
+    {
+      "case": "undated statement",
+      "expected": "review",
+      "actual": "review",
+      "values": [],
+      "passed": true
+    },
+    {
+      "case": "attribution",
+      "expected": "qualified",
+      "actual": "qualified",
+      "values": [
+        "supplier delay"
+      ],
+      "passed": true
+    },
+    {
+      "case": "unreviewed source",
+      "expected": "review",
+      "actual": "review",
+      "values": [],
+      "passed": true
+    },
+    {
+      "case": "missing evidence",
+      "expected": "gap",
+      "actual": "gap",
+      "values": [],
+      "passed": true
+    },
+    {
+      "case": "historical baseline",
+      "expected": "evidence",
+      "actual": "evidence",
+      "values": [
+        20
+      ],
+      "passed": true
+    },
+    {
+      "case": "revised baseline",
+      "expected": "evidence",
+      "actual": "evidence",
+      "values": [
+        16
+      ],
+      "passed": true
+    },
+    {
+      "case": "before records",
+      "expected": "gap",
+      "actual": "gap",
+      "values": [],
+      "passed": true
+    }
+  ],
+  "retrieval_comparison": {
+    "gold_locators": 11,
+    "raw_top1_hits": 3,
+    "curated_active_hits": 11,
+    "limitation": "Synthetic, hand-curated lexical comparison; not a blind evaluation, raw-LLM or semantic quality comparison."
+  }
+}

@@ -1,0 +1,23 @@
+name: Reference acceptance
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m unittest discover -s tests -v
+      - run: |
+          python -m ail init --demo
+          python -m ail ingest
+          python -m ail benchmark
+          python -m ail brief "spent budget" --scope North --baseline approved_budget --actual spent_budget --output workspace/deliverables/budget.json
+          python -m ail verify workspace/deliverables/budget.json
+          python -m ail render workspace/deliverables/budget.json
