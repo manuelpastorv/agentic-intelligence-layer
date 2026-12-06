@@ -1,12 +1,36 @@
 # Agentic Intelligence Layer
 
-**Beyond the Second Brain — from stored knowledge to evidence-grounded professional execution.**
+**Beyond the Second Brain — make an organization’s accumulating knowledge queryable.**
+
+**v0.2 introduces organization-wide intelligence:** one indexed corpus across departments, versioned originals, incremental updates, evidence, reviewed claims, and access-filtered query packets for any connected agent. Tested with 2,400 and 12,000 fictional documents.
 
 A model-independent, cloneable methodology and runnable local reference for turning your own professional documents into a source-bound intelligence layer. Built for consultants, researchers, managers, founders and delivery teams.
 
 A second brain helps you remember; an intelligence layer helps you investigate, analyze, decide and prepare work with explicit evidence and acceptance boundaries.
 
 [Quick start](#try-it-in-five-commands) · [Use your own documents](#build-your-own-layer) · [Methodology](METHODOLOGY.md) · [Contract](CONTRACT.md) · [Case study](examples/synthetic-engagement/CASE_STUDY.md) · [Evaluation](evaluations/README.md)
+
+## Try organization-wide intelligence
+
+```sh
+git clone https://github.com/manuelpastorv/agentic-intelligence-layer.git
+cd agentic-intelligence-layer
+python3 -m ail org demo --documents 2400 --workspace workspaces/demo-company
+python3 -m ail org sync --workspace workspaces/demo-company
+python3 -m ail org query "ORION-043" --workspace workspaces/demo-company --principal analyst --area finance --area delivery --area procurement
+python3 -m ail org catalog --workspace workspaces/demo-company --principal analyst --entity ORION-043
+```
+
+One query can span departments; one corpus keeps accumulating. No API key, no fixed notebook/source quota implemented. Original versions are archived, unchanged files are not re-extracted, access filters apply before result limits, and reviewed claims preserve cross-area conflicts. The model consumes compact source packets rather than an entire corpus.
+
+| Tested synthetic scale | Documents | Passages | Acceptance | Median packet retrieval |
+| --- | ---: | ---: | ---: | ---: |
+| Organization reference | 2,400 | 10,873 | 35/35 | 5.59 ms |
+| Scale stress | 12,000 | 56,171 | 35/35 | 22.03 ms |
+
+[Organization guide](docs/ORGANIZATION.md) · [Organization contract](ORG_CONTRACT.md) · [Reproducible scale evidence](evaluations/ORGANIZATION_RECEIPT.md)
+
+To use your own organization, run `python3 -m ail org init --workspace workspaces/my-company`, configure areas and local principals in `organization.json`, then copy authorized documents into `inbox/<area>/` and sync. Text, CSV, JSON, DOCX, PPTX; optional text PDF and XLSX. Use the read-only organization MCP adapter with a fixed configured principal. Natural-language semantic analysis requires your agent; retrieval is lexical with exact entity filters and aliases. The cited timings measure retrieval, not LLM answers. Access filtering is local reference behavior and not authenticated enterprise security. Native SaaS connectors, OCR, source-ACL sync and production isolation are not included.
 
 ## Try it in five commands
 
@@ -94,6 +118,8 @@ The reference demonstrates core Level 1–3 capabilities and a limited Level 4 a
 The numbered examples and benchmarks measure structural behavior on synthetic records, not real-world accuracy or comparative LLM quality. The verifier shares the implementation of the draft generator; it is a deterministic replay check, not an independent semantic evaluator or security principal.
 
 ## Limits
+
+The older engagement-mode commands below retain their original limits; organizational mode has its own [capability and security boundaries](docs/ORGANIZATION.md#7-what-makes-it-a-reference-not-a-deployed-enterprise-system).
 
 Text/Markdown only; manually convert PDFs/scans while preserving originals and page mappings. Lightweight lexical retrieval uses aliases; it does not solve arbitrary semantics, multilingual translation, or large-corpus search. Scoped queries do not surface unscoped raw passages. Sources may contain adversarial text; the server treats them as data but cannot prevent a separate model from following it. No automatic extraction of true facts, external delivery, autonomous decisions, authentication, concurrent writes or production security guarantees. See [methodology](METHODOLOGY.md) and [evaluation](evaluations/README.md).
 

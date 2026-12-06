@@ -7,6 +7,11 @@ from . import core
 
 
 def main(argv=None):
+    if argv is None:
+        argv = sys.argv[1:]
+    if argv and argv[0] == "org":
+        from .org_cli import main as org_main
+        return org_main(argv[1:])
     p = argparse.ArgumentParser(prog="python -m ail", description="A local, source-bound intelligence layer.")
     sub = p.add_subparsers(dest="command", required=True)
     for name in ("init", "catalog", "record", "ingest", "status", "query", "brief", "verify", "render", "benchmark"):

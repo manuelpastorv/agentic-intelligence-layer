@@ -53,3 +53,9 @@ This project is a starter: it implements structural controls through Level 3 and
 ## Learning record
 
 Use a private decision record with date, scope, question, evidence IDs, alternatives, assumptions, chosen decision, authorized owner, follow-up and review status. An agent suggestion is never a confirmed decision. Capture failed queries and unsupported assertions as new test cases, without copying confidential examples into the public starter.
+
+## Organization-wide design (AIL-002)
+
+The unit of accumulation is the organization, not the notebook. Keep one indexed corpus with source identity, document versions, area/permission metadata, exact locators, entity filters and reviewed high-value claims. Index new documents before curating them; human review progressively promotes only important facts. An agent can query across areas with bounded source packets, inspect whole documents through paging and use a claim register for conflicts, dates and revisions.
+
+The organizational reference uses local SQLite FTS5 with incremental parsing, original archives, a metadata catalog, policy-filtered reads and a fixed-principal read-only MCP adapter. It does not claim authenticated enterprise security or superior general semantic quality. The [AIL-002 contract](ORG_CONTRACT.md) and [organization guide](docs/ORGANIZATION.md) define the scale gate, operational workflow and boundaries.

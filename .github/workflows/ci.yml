@@ -21,3 +21,5 @@ jobs:
           python -m ail brief "spent budget" --scope North --baseline approved_budget --actual spent_budget --output workspace/deliverables/budget.json
           python -m ail verify workspace/deliverables/budget.json
           python -m ail render workspace/deliverables/budget.json
+      - name: Organization-wide 2,400-document scale acceptance
+        run: python -m ail org benchmark --documents 2400 --workspace workspaces/ci-org
