@@ -8,7 +8,7 @@ The commercial promise is cumulative organizational intelligence, not a claim of
 
 | ID | Requirement | Acceptance gate |
 |---|---|---|
-| ORG-01 | One organization-wide corpus | Index at least 2,400 synthetic documents across six departments; retrieve all five authorized department records for each of ten cross-area entity queries. |
+| ORG-01 | One organization-wide corpus | Index at least 2,400 synthetic documents across six departments; retrieve all five authorized department records and their exact expected metric passages for each of ten cross-area entity queries (50/50). |
 | ORG-02 | Incremental accumulation | Unchanged files require zero re-extraction; adding, revising and removing documents affects only changed records; preserve historical versions and source hashes. |
 | ORG-03 | Heterogeneous sources | TXT/MD/CSV/JSON/JSONL/DOCX/PPTX; optional text PDF and XLSX extraction with locator evidence. Unsupported/unreadable files quarantined, never silently treated as indexed. |
 | ORG-04 | Search and inventory | Persistent SQLite FTS5; bounded evidence packet, lexical aliases, per-area balancing, explicit entity filters, paginated catalog, authorized counts and document passage reads. No fixed notebook/source quota in the implementation. |

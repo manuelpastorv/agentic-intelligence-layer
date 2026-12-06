@@ -85,12 +85,15 @@ def benchmark(path,count=2400):
     for i in indices:
         code=f"ORION-{i:03d}"
         started=time.perf_counter()
-        result=org.query(root,code,"analyst",list(OPEN_AREAS),limit=10)
+        result=org.query(root,code+" budget capacity supplier pipeline compliance","analyst",list(OPEN_AREAS),limit=10,entity=code)
         timings.append((time.perf_counter()-started)*1000)
         expected={f"{a}/project-{i:03d}.md" for a in OPEN_AREAS}
         actual={h["path"] for h in result["hits"]}
-        check("cross-area "+code,expected<=actual and all(h["area"]!="people" for h in result["hits"]),
-              {"expected":len(expected),"retrieved":len(expected&actual)})
+        # Check the actual source passage and metric, not just the document ID.
+        gold={a:f"{code} {DATA[a][0]}: {(i+1)*13+(j+1)*100} {DATA[a][1]}." for j,a in enumerate(OPEN_AREAS)}
+        metrics=sum(any(h["area"]==a and phrase in h["quote"] for h in result["hits"]) for a,phrase in gold.items())
+        check("cross-area "+code,expected<=actual and metrics==len(OPEN_AREAS) and all(h["area"]!="people" for h in result["hits"]),
+              {"expected_documents":len(expected),"retrieved_documents":len(expected&actual),"expected_metric_passages":len(gold),"retrieved_metric_passages":metrics})
     global_packet=org.query(root,"ORION-043","director",limit=24,entity="ORION-043")
     check("unified corpus query without selecting departments",set(global_packet["areas_returned"])==set(AREAS))
     cat=org.catalog(root,"analyst",entity="ORION-043",limit=2)

@@ -25,8 +25,10 @@ One query can span departments; one corpus keeps accumulating. No API key, no fi
 
 | Tested synthetic scale | Documents | Passages | Acceptance | Median packet retrieval |
 | --- | ---: | ---: | ---: | ---: |
-| Organization reference | 2,400 | 10,873 | 35/35 | 5.59 ms |
-| Scale stress | 12,000 | 56,171 | 35/35 | 22.03 ms |
+| Organization reference | 2,400 | 10,873 | 35/35 | 8.00 ms |
+| Scale stress | 12,000 | 56,171 | 35/35 | 28.71 ms |
+
+Each scale test also recovered **50/50 exact metric passages** across ten multi-department questions, not just the matching filenames.
 
 [Organization guide](docs/ORGANIZATION.md) · [Organization contract](ORG_CONTRACT.md) · [Reproducible scale evidence](evaluations/ORGANIZATION_RECEIPT.md)
 

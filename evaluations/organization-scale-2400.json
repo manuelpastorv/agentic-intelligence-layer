@@ -6,11 +6,11 @@
   "areas": 6,
   "corpus_bytes": 11258181,
   "initial_passages": 10873,
-  "initial_sync_ms": 685.51,
-  "no_change_sync_ms": 171.85,
-  "incremental_sync_ms": 171.67,
-  "query_median_ms": 5.59,
-  "query_max_ms": 6.24,
+  "initial_sync_ms": 533.99,
+  "no_change_sync_ms": 174.85,
+  "incremental_sync_ms": 167.97,
+  "query_median_ms": 8.0,
+  "query_max_ms": 8.35,
   "query_samples": 10,
   "cases": [
     {
@@ -27,80 +27,100 @@
       "case": "cross-area ORION-001",
       "passed": true,
       "detail": {
-        "expected": 5,
-        "retrieved": 5
+        "expected_documents": 5,
+        "retrieved_documents": 5,
+        "expected_metric_passages": 5,
+        "retrieved_metric_passages": 5
       }
     },
     {
       "case": "cross-area ORION-007",
       "passed": true,
       "detail": {
-        "expected": 5,
-        "retrieved": 5
+        "expected_documents": 5,
+        "retrieved_documents": 5,
+        "expected_metric_passages": 5,
+        "retrieved_metric_passages": 5
       }
     },
     {
       "case": "cross-area ORION-019",
       "passed": true,
       "detail": {
-        "expected": 5,
-        "retrieved": 5
+        "expected_documents": 5,
+        "retrieved_documents": 5,
+        "expected_metric_passages": 5,
+        "retrieved_metric_passages": 5
       }
     },
     {
       "case": "cross-area ORION-043",
       "passed": true,
       "detail": {
-        "expected": 5,
-        "retrieved": 5
+        "expected_documents": 5,
+        "retrieved_documents": 5,
+        "expected_metric_passages": 5,
+        "retrieved_metric_passages": 5
       }
     },
     {
       "case": "cross-area ORION-071",
       "passed": true,
       "detail": {
-        "expected": 5,
-        "retrieved": 5
+        "expected_documents": 5,
+        "retrieved_documents": 5,
+        "expected_metric_passages": 5,
+        "retrieved_metric_passages": 5
       }
     },
     {
       "case": "cross-area ORION-099",
       "passed": true,
       "detail": {
-        "expected": 5,
-        "retrieved": 5
+        "expected_documents": 5,
+        "retrieved_documents": 5,
+        "expected_metric_passages": 5,
+        "retrieved_metric_passages": 5
       }
     },
     {
       "case": "cross-area ORION-127",
       "passed": true,
       "detail": {
-        "expected": 5,
-        "retrieved": 5
+        "expected_documents": 5,
+        "retrieved_documents": 5,
+        "expected_metric_passages": 5,
+        "retrieved_metric_passages": 5
       }
     },
     {
       "case": "cross-area ORION-163",
       "passed": true,
       "detail": {
-        "expected": 5,
-        "retrieved": 5
+        "expected_documents": 5,
+        "retrieved_documents": 5,
+        "expected_metric_passages": 5,
+        "retrieved_metric_passages": 5
       }
     },
     {
       "case": "cross-area ORION-398",
       "passed": true,
       "detail": {
-        "expected": 5,
-        "retrieved": 5
+        "expected_documents": 5,
+        "retrieved_documents": 5,
+        "expected_metric_passages": 5,
+        "retrieved_metric_passages": 5
       }
     },
     {
       "case": "cross-area ORION-399",
       "passed": true,
       "detail": {
-        "expected": 5,
-        "retrieved": 5
+        "expected_documents": 5,
+        "retrieved_documents": 5,
+        "expected_metric_passages": 5,
+        "retrieved_metric_passages": 5
       }
     },
     {

@@ -394,6 +394,10 @@ def query(path,question,principal,areas=None,observed_before=None,limit=12,entit
     if entity is not None and (not isinstance(entity,str) or not entity.strip() or len(entity)>150):
         raise LayerError("Entity must be a nonempty string up to 150 characters.")
     expr,terms=query_terms(question,pol)
+    if entity and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9 _-]*",entity):
+        # Narrow the inverted index before ranking generic terms; exact metadata match
+        # is still enforced by the relational revision_entities predicate.
+        expr="("+expr+") AND metadata:"+'"'+entity.replace('"','""')+'"'
     c=open_db(root)
     try:
         timestamp=last_sync(c)
