@@ -11,7 +11,7 @@ Scope: the public, fictional, model-independent reference. See [contract](../ADV
 | Organization benchmark, 2,400 documents | 35/35 |
 | Advisor benchmark, three domains plus organization integration | 64/64 |
 
-All executed locally from the modified reference. The independent organization-scale benchmark retains its existing 12,000-document receipt; v0.3 reran the 2,400-document case. [Machine-readable advisory results](advisor-benchmark.json) include individual checks and local fixture timings, not model latency or human onboarding time.
+All executed locally from the modified reference and repeated successfully from an anonymous fresh clone of published implementation commit [`1d909cd`](https://github.com/manuelpastorv/agentic-intelligence-layer/commit/1d909cd4c5617db9c53468441a4b1b4fa39fab0e). The clean-clone public-policy demo also produced its expected brief and critical gap. The Python 3.10 / 3.13 [GitHub Actions acceptance run](https://github.com/manuelpastorv/agentic-intelligence-layer/actions/runs/47720782056) completed successfully. The independent organization-scale benchmark retains its existing 12,000-document receipt; v0.3 reran the 2,400-document case. [Machine-readable advisory results](advisor-benchmark.json) include individual checks and local fixture timings, not model latency or human onboarding time.
 
 | Hypothetical domain | Actual prepared evidence | Critical gap | Authored reference recommendation | Simulated owner outcome |
 | --- | ---: | --- | --- | --- |

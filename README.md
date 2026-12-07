@@ -41,7 +41,7 @@ python3 -m ail advisor benchmark --workspace workspaces/advisor-benchmark
 
 The key loop: **project profile → indexed knowledge → Decision Map → task contract → agent analysis → evidence verification → human review/decision → reviewed learning**. Reuse the same organizational corpus by adding `--attach` when initializing the advisor. This is a starter for Codex, Claude Code or any agent with local CLI access, not a standalone reasoning model.
 
-[Advisor guide](docs/ADVISOR.md) · [AIL-003 contract](ADVISOR_CONTRACT.md) · [Acceptance evidence](evaluations/ADVISOR_RECEIPT.md)
+[Advisor guide](docs/ADVISOR.md) · [AIL-003 contract](ADVISOR_CONTRACT.md) · [Acceptance evidence](evaluations/ADVISOR_RECEIPT.md) · [Launch post draft](docs/LAUNCH_POST.md)
 
 ## Try organization-wide intelligence
 
