@@ -1,0 +1,89 @@
+{
+  "run_id": "REPLACE_WITH_RUN_ID",
+  "findings": [
+    {
+      "id": "F1",
+      "claim": "State a material observation, attributed statement, inference or assumption.",
+      "kind": "observation",
+      "refs": [
+        "E001"
+      ],
+      "counter_refs": [],
+      "uncertainty": "State source limitation and uncertainty."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "Plausible explanation.",
+      "support_findings": [
+        "F1"
+      ],
+      "counter_findings": [],
+      "test": "Evidence or experiment that could refute it."
+    }
+  ],
+  "options": [
+    {
+      "id": "O1",
+      "title": "Option name",
+      "description": "Describe option, including status quo if appropriate.",
+      "criteria": [
+        {
+          "criterion_id": "COPY_CONFIGURED_CRITERION_ID",
+          "assessment": "unknown",
+          "rationale": "Why and what evidence could change this.",
+          "finding_ids": []
+        }
+      ],
+      "risk_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "risk": "State material risk.",
+      "likelihood": "unknown",
+      "impact": "unknown",
+      "mitigation": "Mitigation.",
+      "finding_ids": [
+        "F1"
+      ]
+    }
+  ],
+  "recommendation": {
+    "status": "conditional",
+    "option_id": "O1",
+    "rationale": "Proposed judgment, not approval.",
+    "finding_ids": [
+      "F1"
+    ],
+    "tradeoffs": [
+      "State trade-off."
+    ],
+    "conditions": [
+      "Specify condition before reliance."
+    ]
+  },
+  "gaps": [
+    {
+      "lane_id": "COPY_CRITICAL_LANE_ID",
+      "question": "What is missing or conflicted?",
+      "next_step": "How to resolve."
+    }
+  ],
+  "actions": [
+    {
+      "action": "Proposed next action.",
+      "owner_role": "Proposed role",
+      "when": "Proposed timing",
+      "dependency": "Required evidence or approval",
+      "status": "proposed"
+    }
+  ],
+  "summary_finding_ids": [
+    "F1"
+  ]
+}

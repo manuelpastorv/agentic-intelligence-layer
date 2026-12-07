@@ -1,0 +1,28 @@
+[
+  {
+    "id": "MC-1",
+    "entity": "metro_recovery",
+    "metric": "completed_shelters",
+    "scope": "program",
+    "value": 12,
+    "unit": "shelters",
+    "kind": "statement",
+    "observed": "2026-06-30",
+    "source": "delivery/progress.md",
+    "needle": "12 shelters",
+    "supersedes": []
+  },
+  {
+    "id": "MC-2",
+    "entity": "metro_recovery",
+    "metric": "completed_shelters",
+    "scope": "program",
+    "value": 11,
+    "unit": "shelters",
+    "kind": "observation",
+    "observed": "2026-06-30",
+    "source": "delivery/register.md",
+    "needle": "11 shelters",
+    "supersedes": []
+  }
+]

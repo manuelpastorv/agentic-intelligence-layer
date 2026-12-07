@@ -1,0 +1,28 @@
+{
+  "reviewer_role": "CONFIGURED_REVIEWER_ROLE",
+  "independent": false,
+  "scores": {
+    "precision": {
+      "score": 0,
+      "rationale": "Explain judgment against original evidence and task."
+    },
+    "coverage": {
+      "score": 0,
+      "rationale": "Explain judgment against original evidence and task."
+    },
+    "analysis": {
+      "score": 0,
+      "rationale": "Explain judgment against original evidence and task."
+    },
+    "actionability": {
+      "score": 0,
+      "rationale": "Explain judgment against original evidence and task."
+    },
+    "uncertainty": {
+      "score": 0,
+      "rationale": "Explain judgment against original evidence and task."
+    }
+  },
+  "critical_failures": [],
+  "notes": "Record review limitations; do not claim independence without it."
+}

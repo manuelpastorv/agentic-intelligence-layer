@@ -1,0 +1,337 @@
+{
+  "state": "benchmark_complete",
+  "synthetic": true,
+  "live_model_used": false,
+  "independent_semantic_review_performed": false,
+  "passed": 64,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "public-policy: expected gaps and accepted draft",
+      "passed": true
+    },
+    {
+      "check": "public-policy: resume stable context",
+      "passed": true
+    },
+    {
+      "check": "public-policy: configured principal enforced",
+      "passed": true
+    },
+    {
+      "check": "public-policy: unknown citation rejected",
+      "passed": true
+    },
+    {
+      "check": "public-policy: missing decision criterion rejected",
+      "passed": true
+    },
+    {
+      "check": "public-policy: unreviewed action rejected",
+      "passed": true
+    },
+    {
+      "check": "public-policy: invalid run rejected",
+      "passed": true
+    },
+    {
+      "check": "public-policy: hidden critical gaps rejected",
+      "passed": true
+    },
+    {
+      "check": "public-policy: unqualified recommendation rejected",
+      "passed": true
+    },
+    {
+      "check": "public-policy: conditional selection blocked",
+      "passed": true
+    },
+    {
+      "check": "public-policy: competing reviewed claims recovered",
+      "passed": true
+    },
+    {
+      "check": "public-policy: omitted competing citations rejected",
+      "passed": true
+    },
+    {
+      "check": "public-policy: human confirmation required",
+      "passed": true
+    },
+    {
+      "check": "public-policy: wrong owner blocked",
+      "passed": true
+    },
+    {
+      "check": "public-policy: decision explicitly separate",
+      "passed": true
+    },
+    {
+      "check": "public-policy: duplicate decision rejected",
+      "passed": true
+    },
+    {
+      "check": "public-policy: self-review cannot meet independent rubric",
+      "passed": true
+    },
+    {
+      "check": "public-policy: rubric assertion distinct from verified independence",
+      "passed": true
+    },
+    {
+      "check": "public-policy: no-change sync preserves run",
+      "passed": true
+    },
+    {
+      "check": "public-policy: prior decision and reviewed lesson preserved",
+      "passed": true
+    },
+    {
+      "check": "public-policy: changed source invalidates prior run",
+      "passed": true
+    },
+    {
+      "check": "public-policy: stale decision narrative omitted; method lesson retained",
+      "passed": true
+    },
+    {
+      "check": "business: expected gaps and accepted draft",
+      "passed": true
+    },
+    {
+      "check": "business: resume stable context",
+      "passed": true
+    },
+    {
+      "check": "business: configured principal enforced",
+      "passed": true
+    },
+    {
+      "check": "business: unknown citation rejected",
+      "passed": true
+    },
+    {
+      "check": "business: missing decision criterion rejected",
+      "passed": true
+    },
+    {
+      "check": "business: unreviewed action rejected",
+      "passed": true
+    },
+    {
+      "check": "business: invalid run rejected",
+      "passed": true
+    },
+    {
+      "check": "business: hidden critical gaps rejected",
+      "passed": true
+    },
+    {
+      "check": "business: unqualified recommendation rejected",
+      "passed": true
+    },
+    {
+      "check": "business: conditional selection blocked",
+      "passed": true
+    },
+    {
+      "check": "business: human confirmation required",
+      "passed": true
+    },
+    {
+      "check": "business: wrong owner blocked",
+      "passed": true
+    },
+    {
+      "check": "business: decision explicitly separate",
+      "passed": true
+    },
+    {
+      "check": "business: duplicate decision rejected",
+      "passed": true
+    },
+    {
+      "check": "business: self-review cannot meet independent rubric",
+      "passed": true
+    },
+    {
+      "check": "business: rubric assertion distinct from verified independence",
+      "passed": true
+    },
+    {
+      "check": "business: no-change sync preserves run",
+      "passed": true
+    },
+    {
+      "check": "business: prior decision and reviewed lesson preserved",
+      "passed": true
+    },
+    {
+      "check": "business: changed source invalidates prior run",
+      "passed": true
+    },
+    {
+      "check": "business: stale decision narrative omitted; method lesson retained",
+      "passed": true
+    },
+    {
+      "check": "research: expected gaps and accepted draft",
+      "passed": true
+    },
+    {
+      "check": "research: resume stable context",
+      "passed": true
+    },
+    {
+      "check": "research: configured principal enforced",
+      "passed": true
+    },
+    {
+      "check": "research: unknown citation rejected",
+      "passed": true
+    },
+    {
+      "check": "research: missing decision criterion rejected",
+      "passed": true
+    },
+    {
+      "check": "research: unreviewed action rejected",
+      "passed": true
+    },
+    {
+      "check": "research: invalid run rejected",
+      "passed": true
+    },
+    {
+      "check": "research: human confirmation required",
+      "passed": true
+    },
+    {
+      "check": "research: wrong owner blocked",
+      "passed": true
+    },
+    {
+      "check": "research: decision explicitly separate",
+      "passed": true
+    },
+    {
+      "check": "research: duplicate decision rejected",
+      "passed": true
+    },
+    {
+      "check": "research: self-review cannot meet independent rubric",
+      "passed": true
+    },
+    {
+      "check": "research: rubric assertion distinct from verified independence",
+      "passed": true
+    },
+    {
+      "check": "research: no-change sync preserves run",
+      "passed": true
+    },
+    {
+      "check": "research: prior decision and reviewed lesson preserved",
+      "passed": true
+    },
+    {
+      "check": "research: changed source invalidates prior run",
+      "passed": true
+    },
+    {
+      "check": "research: stale decision narrative omitted; method lesson retained",
+      "passed": true
+    },
+    {
+      "check": "scale: attach preserves existing corpus and authorized count",
+      "passed": true
+    },
+    {
+      "check": "scale: retrieve all five authorized metric passages",
+      "passed": true
+    },
+    {
+      "check": "scale: restricted staffing is a required gap",
+      "passed": true
+    },
+    {
+      "check": "scale: replay all evidence citations",
+      "passed": true
+    },
+    {
+      "check": "scale: non-configured principal cannot resume",
+      "passed": true
+    }
+  ],
+  "domains": [
+    {
+      "example": "public-policy",
+      "decision_id": "recover_delivery",
+      "critical_gaps": [
+        "progress"
+      ],
+      "recommendation": "conditional",
+      "simulated_human_outcome": "deferred",
+      "metrics": {
+        "findings": 3,
+        "cited_evidence": 4,
+        "hypotheses": 2,
+        "options": 2,
+        "risks": 2,
+        "critical_gaps": 1,
+        "recommendation_status": "conditional",
+        "verified_packet_citations": 4
+      },
+      "local_fixture_workflow_seconds": 0.115
+    },
+    {
+      "example": "business",
+      "decision_id": "launch_strategy",
+      "critical_gaps": [
+        "margin"
+      ],
+      "recommendation": "conditional",
+      "simulated_human_outcome": "deferred",
+      "metrics": {
+        "findings": 3,
+        "cited_evidence": 3,
+        "hypotheses": 1,
+        "options": 2,
+        "risks": 2,
+        "critical_gaps": 1,
+        "recommendation_status": "conditional",
+        "verified_packet_citations": 3
+      },
+      "local_fixture_workflow_seconds": 0.083
+    },
+    {
+      "example": "research",
+      "decision_id": "study_design",
+      "critical_gaps": [],
+      "recommendation": "proposed",
+      "simulated_human_outcome": "selected",
+      "metrics": {
+        "findings": 3,
+        "cited_evidence": 3,
+        "hypotheses": 2,
+        "options": 2,
+        "risks": 2,
+        "critical_gaps": 0,
+        "recommendation_status": "proposed",
+        "verified_packet_citations": 3
+      },
+      "local_fixture_workflow_seconds": 0.08
+    }
+  ],
+  "scale_integration": {
+    "documents": 2400,
+    "authorized_documents": 1999,
+    "expected_metric_passages": 5,
+    "recovered_metric_passages": 5,
+    "packet_citations": 10,
+    "critical_gaps": [
+      "people"
+    ],
+    "local_prepare_and_checks_seconds": 0.064
+  }
+}

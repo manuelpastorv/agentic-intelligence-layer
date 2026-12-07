@@ -1,0 +1,21 @@
+{
+  "areas": {
+    "sales": [
+      "staff"
+    ],
+    "finance": [
+      "staff"
+    ],
+    "product": [
+      "staff"
+    ]
+  },
+  "principals": {
+    "owner": [
+      "staff"
+    ],
+    "limited": []
+  },
+  "document_permissions": {},
+  "aliases": {}
+}

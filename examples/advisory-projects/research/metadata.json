@@ -1,0 +1,38 @@
+{
+  "data/results.md": {
+    "title": "Pilot descriptive results",
+    "observed": "2026-06-30",
+    "kind": "observation",
+    "entities": [
+      "learning_study"
+    ],
+    "tags": [
+      "participants",
+      "change"
+    ]
+  },
+  "methods/design.md": {
+    "title": "Methods note",
+    "observed": "2026-06-30",
+    "kind": "plan",
+    "entities": [
+      "learning_study"
+    ],
+    "tags": [
+      "nonrandom",
+      "selection"
+    ]
+  },
+  "governance/ethics.md": {
+    "title": "Ethics and data note",
+    "observed": "2026-06-30",
+    "kind": "statement",
+    "entities": [
+      "learning_study"
+    ],
+    "tags": [
+      "ethics",
+      "consent"
+    ]
+  }
+}

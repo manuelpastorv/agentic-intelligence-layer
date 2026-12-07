@@ -1,0 +1,201 @@
+{
+  "run_id": "FIXTURE",
+  "findings": [
+    {
+      "id": "F1",
+      "claim": "The delivery report states 12 completed shelters while the acceptance register records 11. Both are below the approved June milestone of 20.",
+      "kind": "statement",
+      "refs": [
+        "@delivery/progress.md"
+      ],
+      "counter_refs": [
+        "@delivery/register.md"
+      ],
+      "uncertainty": "The reporting definitions may differ; neither reconciled figure is established."
+    },
+    {
+      "id": "F2",
+      "claim": "Recorded expenditure is 70000 credits against an approved budget of 100000 credits.",
+      "kind": "observation",
+      "refs": [
+        "@finance/budget.md"
+      ],
+      "counter_refs": [],
+      "uncertainty": "Committed costs and time-phased plan are absent; 30000 is an arithmetic difference, not proven available cash."
+    },
+    {
+      "id": "F3",
+      "claim": "The supplier reports six weeks for fittings; no alternative vendor has been confirmed.",
+      "kind": "statement",
+      "refs": [
+        "@procurement/supplier.md"
+      ],
+      "counter_refs": [],
+      "uncertainty": "Supplier timing is an attributed estimate, not a confirmed delivery schedule."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "Supply lead time may constrain near-term recovery.",
+      "support_findings": [
+        "F3"
+      ],
+      "counter_findings": [],
+      "test": "Confirm purchase-order and stock data; identify whether fittings are on the critical path."
+    },
+    {
+      "id": "H2",
+      "hypothesis": "The apparent completion gap partly reflects inconsistent acceptance/reporting definitions.",
+      "support_findings": [
+        "F1"
+      ],
+      "counter_findings": [],
+      "test": "Reconcile location-level acceptance records against the delivery report; separate delivery from acceptance."
+    }
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "risk": "Unsafe or incorrectly reported acceleration",
+      "likelihood": "medium",
+      "impact": "high",
+      "mitigation": "Reconcile accepted sites and retain inspection gates.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "id": "R2",
+      "risk": "Uncommitted cost or supplier availability assumed",
+      "likelihood": "unknown",
+      "impact": "high",
+      "mitigation": "Validate committed-cost ledger and written supplier schedule before reprioritizing.",
+      "finding_ids": [
+        "F2",
+        "F3"
+      ]
+    }
+  ],
+  "options": [
+    {
+      "id": "O1",
+      "title": "Targeted recovery after reconciliation",
+      "description": "Reconcile register, map blocked sites and prioritize available fittings under an approved cost check.",
+      "criteria": [
+        {
+          "criterion_id": "impact",
+          "assessment": "mixed",
+          "rationale": "Targets documented completion ambiguity and likely bottleneck.",
+          "finding_ids": [
+            "F1",
+            "F3"
+          ]
+        },
+        {
+          "criterion_id": "cost",
+          "assessment": "unknown",
+          "rationale": "Committed costs and time-phased baseline are missing.",
+          "finding_ids": [
+            "F2"
+          ]
+        },
+        {
+          "criterion_id": "feasibility",
+          "assessment": "mixed",
+          "rationale": "Lead time needs confirmation and acceptance gates remain.",
+          "finding_ids": [
+            "F3",
+            "F1"
+          ]
+        }
+      ],
+      "risk_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Extend milestone without targeted intervention",
+      "description": "Prepare a rebaseline proposal, retaining inspections and obtaining a revised procurement schedule.",
+      "criteria": [
+        {
+          "criterion_id": "impact",
+          "assessment": "unfavorable",
+          "rationale": "Does not itself address completion or supply bottleneck.",
+          "finding_ids": [
+            "F1",
+            "F3"
+          ]
+        },
+        {
+          "criterion_id": "cost",
+          "assessment": "unknown",
+          "rationale": "No committed-cost ledger supports the reschedule.",
+          "finding_ids": [
+            "F2"
+          ]
+        },
+        {
+          "criterion_id": "feasibility",
+          "assessment": "mixed",
+          "rationale": "Requires authority and confirmed supplier schedule.",
+          "finding_ids": [
+            "F3"
+          ]
+        }
+      ],
+      "risk_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "recommendation": {
+    "status": "conditional",
+    "option_id": "O1",
+    "rationale": "Targeted recovery is more diagnostic than a blanket change; do not adopt either completion figure or promise delivery dates until reconciliation and cost review.",
+    "finding_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "tradeoffs": [
+      "Reconciliation consumes short-term management time but reduces false progress claims.",
+      "Prioritizing near-ready sites may delay more complex locations; check equity and safety."
+    ],
+    "conditions": [
+      "Reconcile 11 versus 12 accepted shelters.",
+      "Confirm committed costs, written lead times and safety acceptance."
+    ]
+  },
+  "gaps": [
+    {
+      "lane_id": "progress",
+      "question": "Which sites are safely accepted and what explains 11 versus 12?",
+      "next_step": "Delivery and acceptance teams jointly reconcile location records."
+    }
+  ],
+  "actions": [
+    {
+      "action": "Reconcile site identifiers and inspection status.",
+      "owner_role": "Delivery lead",
+      "when": "Proposed next review",
+      "dependency": "Access to both registers",
+      "status": "proposed"
+    },
+    {
+      "action": "Validate commitments and supplier lead time.",
+      "owner_role": "Finance and procurement",
+      "when": "Before selecting a recovery plan",
+      "dependency": "Cost ledger and written schedule",
+      "status": "proposed"
+    }
+  ],
+  "summary_finding_ids": [
+    "F1",
+    "F2",
+    "F3"
+  ]
+}

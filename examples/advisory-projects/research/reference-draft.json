@@ -1,0 +1,193 @@
+{
+  "run_id": "FIXTURE",
+  "findings": [
+    {
+      "id": "F1",
+      "claim": "The descriptive pilot of 120 participants reports 8 percentage-point observed change in the intervention group and 3 in comparison.",
+      "kind": "observation",
+      "refs": [
+        "@data/results.md"
+      ],
+      "counter_refs": [],
+      "uncertainty": "No adjusted estimates or intervals; differences are not causal effects."
+    },
+    {
+      "id": "F2",
+      "claim": "Assignment was nonrandom and participants self-selected; baseline and unmeasured confounding may affect comparisons.",
+      "kind": "observation",
+      "refs": [
+        "@methods/design.md"
+      ],
+      "counter_refs": [],
+      "uncertainty": "Magnitudes of confounding are unknown; controlled follow-up is not yet powered."
+    },
+    {
+      "id": "F3",
+      "claim": "The data steward requires ethics review and documented consent before new recruitment or linkage; follow-up approval is not issued.",
+      "kind": "statement",
+      "refs": [
+        "@governance/ethics.md"
+      ],
+      "counter_refs": [],
+      "uncertainty": "This is a stated requirement, not formal approval."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "The intervention may contribute to the observed difference.",
+      "support_findings": [
+        "F1"
+      ],
+      "counter_findings": [
+        "F2"
+      ],
+      "test": "Use appropriately powered controlled design and prespecified outcomes to evaluate this explanation."
+    },
+    {
+      "id": "H2",
+      "hypothesis": "Selection and baseline imbalance could produce some or all of the observed difference.",
+      "support_findings": [
+        "F2"
+      ],
+      "counter_findings": [
+        "F1"
+      ],
+      "test": "Inspect baseline variables and compare credible adjusted and controlled estimates."
+    }
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "risk": "Overstating causal efficacy from nonrandom comparisons",
+      "likelihood": "high",
+      "impact": "high",
+      "mitigation": "Use descriptive language and register a defensible follow-up design.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "id": "R2",
+      "risk": "Recruitment or linkage without ethics/consent approval",
+      "likelihood": "unknown",
+      "impact": "high",
+      "mitigation": "Do not start recruitment until required approvals are documented.",
+      "finding_ids": [
+        "F3"
+      ]
+    }
+  ],
+  "options": [
+    {
+      "id": "O1",
+      "title": "Design a controlled follow-up",
+      "description": "Prepare a protocol and power analysis, request ethics review and restrict existing report to descriptive evidence.",
+      "criteria": [
+        {
+          "criterion_id": "validity",
+          "assessment": "favorable",
+          "rationale": "Explicitly addresses selection and confounding.",
+          "finding_ids": [
+            "F2"
+          ]
+        },
+        {
+          "criterion_id": "feasibility",
+          "assessment": "mixed",
+          "rationale": "Design planning can begin but power and resources remain unresolved.",
+          "finding_ids": [
+            "F1",
+            "F2"
+          ]
+        },
+        {
+          "criterion_id": "ethics",
+          "assessment": "favorable",
+          "rationale": "Separates planning from recruitment and preserves ethics gate.",
+          "finding_ids": [
+            "F3"
+          ]
+        }
+      ],
+      "risk_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Claim causal effectiveness now",
+      "description": "Interpret the difference in observed changes as causal without credible identification.",
+      "criteria": [
+        {
+          "criterion_id": "validity",
+          "assessment": "unfavorable",
+          "rationale": "Nonrandom assignment prevents defensible causal claims.",
+          "finding_ids": [
+            "F1",
+            "F2"
+          ]
+        },
+        {
+          "criterion_id": "feasibility",
+          "assessment": "mixed",
+          "rationale": "Descriptive reporting is possible but causal claim is unsupported.",
+          "finding_ids": [
+            "F1"
+          ]
+        },
+        {
+          "criterion_id": "ethics",
+          "assessment": "mixed",
+          "rationale": "Existing evidence can be described, not extended without review.",
+          "finding_ids": [
+            "F3"
+          ]
+        }
+      ],
+      "risk_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "recommendation": {
+    "status": "proposed",
+    "option_id": "O1",
+    "rationale": "Recommend only the planning of a controlled follow-up and descriptive reporting. Do not claim causal effectiveness or begin recruitment; ethics approval and power analysis are separate future gates.",
+    "finding_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "tradeoffs": [
+      "A controlled study takes additional time and resources but is more credible.",
+      "A descriptive report is actionable for planning while avoiding false certainty."
+    ],
+    "conditions": []
+  },
+  "gaps": [],
+  "actions": [
+    {
+      "action": "Draft protocol, prespecified outcomes and power analysis.",
+      "owner_role": "Research methods team",
+      "when": "Before formal study approval",
+      "dependency": "Methods review",
+      "status": "proposed"
+    },
+    {
+      "action": "Request ethics review before recruitment or linkage.",
+      "owner_role": "Data steward",
+      "when": "Before any participant action",
+      "dependency": "Documented consent and approval",
+      "status": "proposed"
+    }
+  ],
+  "summary_finding_ids": [
+    "F1",
+    "F2",
+    "F3"
+  ]
+}

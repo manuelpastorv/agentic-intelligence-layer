@@ -1,0 +1,192 @@
+{
+  "run_id": "FIXTURE",
+  "findings": [
+    {
+      "id": "F1",
+      "claim": "The pilot recorded 60 signups, 18 active after 30 days and 6 paying subscriptions.",
+      "kind": "observation",
+      "refs": [
+        "@sales/pilot.md"
+      ],
+      "counter_refs": [],
+      "uncertainty": "Small cohort; inconsistent acquisition-source tracking; not causal evidence."
+    },
+    {
+      "id": "F2",
+      "claim": "Finance estimates six months of runway and a 40-credit acquisition cost on a ten-signup test.",
+      "kind": "statement",
+      "refs": [
+        "@finance/runway.md"
+      ],
+      "counter_refs": [],
+      "uncertainty": "Directional estimates only; verified contribution margin is missing."
+    },
+    {
+      "id": "F3",
+      "claim": "The product team reports onboarding friction and manual support.",
+      "kind": "statement",
+      "refs": [
+        "@product/support.md"
+      ],
+      "counter_refs": [],
+      "uncertainty": "No controlled activation test yet; impact on retention is a hypothesis."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "Onboarding friction may suppress meaningful activation and paying conversion.",
+      "support_findings": [
+        "F1",
+        "F3"
+      ],
+      "counter_findings": [],
+      "test": "Instrument onboarding and compare a focused assisted cohort with a revised self-serve flow."
+    }
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "risk": "Scaling a weak cohort before verifying retention and contribution economics",
+      "likelihood": "high",
+      "impact": "high",
+      "mitigation": "Keep experiment spend capped and validate contribution margin.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "id": "R2",
+      "risk": "A focused test may not generalize to broad market channels",
+      "likelihood": "medium",
+      "impact": "medium",
+      "mitigation": "Track channel and cohort; avoid extrapolating the pilot.",
+      "finding_ids": [
+        "F1",
+        "F3"
+      ]
+    }
+  ],
+  "options": [
+    {
+      "id": "O1",
+      "title": "Focused cohort and economics experiment",
+      "description": "Test onboarding, track channels and calculate verified contribution margin before increasing spend.",
+      "criteria": [
+        {
+          "criterion_id": "retention",
+          "assessment": "favorable",
+          "rationale": "Directly investigates activation and repeat use.",
+          "finding_ids": [
+            "F1",
+            "F3"
+          ]
+        },
+        {
+          "criterion_id": "cash",
+          "assessment": "mixed",
+          "rationale": "Bounds experimentation but margin remains unknown.",
+          "finding_ids": [
+            "F2"
+          ]
+        },
+        {
+          "criterion_id": "speed",
+          "assessment": "favorable",
+          "rationale": "A short cohort test supplies missing metrics.",
+          "finding_ids": [
+            "F1",
+            "F3"
+          ]
+        }
+      ],
+      "risk_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Broad acquisition campaign",
+      "description": "Expand volume before validating cohort economics.",
+      "criteria": [
+        {
+          "criterion_id": "retention",
+          "assessment": "unfavorable",
+          "rationale": "Can add signups without fixing activation friction.",
+          "finding_ids": [
+            "F1",
+            "F3"
+          ]
+        },
+        {
+          "criterion_id": "cash",
+          "assessment": "unfavorable",
+          "rationale": "Runway and acquisition figures are estimates; verified margin absent.",
+          "finding_ids": [
+            "F2"
+          ]
+        },
+        {
+          "criterion_id": "speed",
+          "assessment": "mixed",
+          "rationale": "Acquisition signals arrive quickly but interpretation may be weak.",
+          "finding_ids": [
+            "F1"
+          ]
+        }
+      ],
+      "risk_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "recommendation": {
+    "status": "conditional",
+    "option_id": "O1",
+    "rationale": "Propose a bounded learning experiment, not broad marketing. Confirm the contribution-margin definition and an authorized budget before spending.",
+    "finding_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "tradeoffs": [
+      "Slower acquisition growth in exchange for better evidence of retention and economics.",
+      "A small cohort improves diagnostic clarity but may not generalize."
+    ],
+    "conditions": [
+      "Establish verified contribution margin and authorized experiment budget.",
+      "Define cohort tracking and a stop/review criterion before launch."
+    ]
+  },
+  "gaps": [
+    {
+      "lane_id": "margin",
+      "question": "What is the verified contribution margin per paying subscription?",
+      "next_step": "Finance validates revenue, variable support and acquisition cost data by cohort."
+    }
+  ],
+  "actions": [
+    {
+      "action": "Instrument the onboarding cohort and channel tagging.",
+      "owner_role": "Product and growth",
+      "when": "Proposed next sprint",
+      "dependency": "Owner approval",
+      "status": "proposed"
+    },
+    {
+      "action": "Produce verified unit economics.",
+      "owner_role": "Finance",
+      "when": "Before marketing expansion",
+      "dependency": "Cost and revenue ledger",
+      "status": "proposed"
+    }
+  ],
+  "summary_finding_ids": [
+    "F1",
+    "F2",
+    "F3"
+  ]
+}

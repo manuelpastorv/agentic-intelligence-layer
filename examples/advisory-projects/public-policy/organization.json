@@ -1,0 +1,21 @@
+{
+  "areas": {
+    "delivery": [
+      "staff"
+    ],
+    "finance": [
+      "staff"
+    ],
+    "procurement": [
+      "staff"
+    ]
+  },
+  "principals": {
+    "owner": [
+      "staff"
+    ],
+    "limited": []
+  },
+  "document_permissions": {},
+  "aliases": {}
+}

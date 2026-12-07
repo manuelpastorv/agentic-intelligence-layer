@@ -1,0 +1,47 @@
+{
+  "delivery/progress.md": {
+    "title": "Delivery team June report",
+    "observed": "2026-06-30",
+    "kind": "observation",
+    "entities": [
+      "metro_recovery"
+    ],
+    "tags": [
+      "completion"
+    ]
+  },
+  "delivery/register.md": {
+    "title": "Site acceptance register",
+    "observed": "2026-06-30",
+    "kind": "observation",
+    "entities": [
+      "metro_recovery"
+    ],
+    "tags": [
+      "completion"
+    ]
+  },
+  "finance/budget.md": {
+    "title": "Financial snapshot",
+    "observed": "2026-06-30",
+    "kind": "observation",
+    "entities": [
+      "metro_recovery"
+    ],
+    "tags": [
+      "budget"
+    ]
+  },
+  "procurement/supplier.md": {
+    "title": "Supplier note",
+    "observed": "2026-06-30",
+    "kind": "statement",
+    "entities": [
+      "metro_recovery"
+    ],
+    "tags": [
+      "supplier",
+      "lead time"
+    ]
+  }
+}

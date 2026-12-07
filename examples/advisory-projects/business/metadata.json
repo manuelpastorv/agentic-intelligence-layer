@@ -1,0 +1,37 @@
+{
+  "sales/pilot.md": {
+    "title": "Pilot cohort",
+    "observed": "2026-06-30",
+    "kind": "observation",
+    "entities": [
+      "cedar_launch"
+    ],
+    "tags": [
+      "pilot"
+    ]
+  },
+  "finance/runway.md": {
+    "title": "Finance estimate",
+    "observed": "2026-06-30",
+    "kind": "statement",
+    "entities": [
+      "cedar_launch"
+    ],
+    "tags": [
+      "runway",
+      "acquisition cost"
+    ]
+  },
+  "product/support.md": {
+    "title": "Product support note",
+    "observed": "2026-06-30",
+    "kind": "statement",
+    "entities": [
+      "cedar_launch"
+    ],
+    "tags": [
+      "support",
+      "onboarding"
+    ]
+  }
+}

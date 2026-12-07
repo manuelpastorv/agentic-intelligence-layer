@@ -18,6 +18,12 @@ The unit of design is a professional outcome, not a prompt or a chat session. St
 | Governance | Fail closed on malformed, stale, mutated or incompatible evidence; require human approval of meaning and authority. | Schema, source-hash and replay checks | Independent verifier, identity, secure isolation, release approvals |
 | Learning | Store reviewed revisions, compare benchmarks, log decisions and repeat tests after corrections. | Explicit supersession, regression suite, review workflow | Drift monitoring, holdouts, audited knowledge maintenance |
 
+## The advisory layer: design the work, not just the memory
+
+The v0.3 reference implements a configurable advisory workflow on the organization-wide corpus. A Project Profile captures context, North Star, roles, constraints, and acceptance. A **Decision Map** connects each recurring decision to its human owner, success criteria, required evidence lanes, analytical playbook and deliverable. A bounded work contract freezes the approved profile, principal, current indexed knowledge and source passages. The agent develops findings, competing hypotheses, alternatives, risks, an evidence-bound recommendation and proposed next steps. Structural gates validate references, known conflicts, gap reporting and draft schema; independent reviewers evaluate actual meaning and usefulness. Separate decisions and reviewed method lessons preserve continuity in future runs. A changed source snapshot requires a new contract rather than silently reusing a stale answer.
+
+This is a methodology for making projects intelligible and decision work repeatable, not a claim that retrieval alone yields judgment. Begin with one decision and expand as evidence and feedback justify it. See [AIL-003](ADVISOR_CONTRACT.md) and the [advisor guide](docs/ADVISOR.md).
+
 ## Workflow
 
 1. Define North Star, scope, excluded operations, decisions and acceptable evidence.

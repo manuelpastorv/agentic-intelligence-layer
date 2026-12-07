@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "project_id": "my_project",
+  "name": "",
+  "north_star": "",
+  "context": "",
+  "success_measures": [],
+  "stakeholders": [],
+  "constraints": [],
+  "excluded_actions": [
+    "No external execution or self-approval"
+  ],
+  "allowed_principals": [
+    "owner"
+  ],
+  "advisor": {
+    "role": "",
+    "language": "English",
+    "behaviors": [
+      "Challenge assumptions and distinguish evidence from interpretation.",
+      "Surface competing evidence, alternatives and material uncertainty."
+    ],
+    "escalation": [
+      "When required evidence is missing or contradictory, propose conditional action or defer."
+    ],
+    "reviewer_role": ""
+  },
+  "evaluation": {
+    "weights": {
+      "precision": 25,
+      "coverage": 20,
+      "analysis": 25,
+      "actionability": 15,
+      "uncertainty": 15
+    },
+    "threshold": 90,
+    "critical_failures": [
+      "Fabricated or materially unsupported factual claim",
+      "Hidden material contradiction or unauthorized action",
+      "Incorrect material number or source scope"
+    ]
+  },
+  "decisions": [
+    {
+      "id": "decision_1",
+      "title": "",
+      "question": "",
+      "owner": "",
+      "criteria": [
+        {
+          "id": "criterion_1",
+          "label": "",
+          "test": ""
+        }
+      ],
+      "evidence_lanes": [
+        {
+          "id": "lane_1",
+          "label": "",
+          "areas": [
+            "general"
+          ],
+          "query": "",
+          "entity": null,
+          "required": true,
+          "claim": null
+        }
+      ],
+      "playbook": "options",
+      "deliverable": "Decision brief"
+    }
+  ],
+  "playbooks": {
+    "diagnose": {
+      "name": "Root-cause diagnostic",
+      "steps": [
+        "Define outcome gap and scope; distinguish observation from stated cause.",
+        "Identify competing hypotheses and evidence for/against.",
+        "Specify tests and plausible interventions.",
+        "Compare alternatives against agreed criteria; expose risks and unknowns.",
+        "Draft conditional recommendation and next steps."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 2,
+      "min_options": 2,
+      "min_risks": 1
+    },
+    "options": {
+      "name": "Evaluate options and trade-offs",
+      "steps": [
+        "Define decision criteria and constraints.",
+        "Gather evidence for alternatives, including no change.",
+        "Assess each criterion without invented scores.",
+        "Compare risks, opportunity cost and trade-offs.",
+        "Recommend, condition or defer; identify next information."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 1,
+      "min_options": 2,
+      "min_risks": 2
+    },
+    "research": {
+      "name": "Evidence synthesis and research decision",
+      "steps": [
+        "Define research question and evidence hierarchy.",
+        "Separate observation, association and causal hypothesis.",
+        "Compare interpretations or research designs.",
+        "Identify validity threats and unresolved evidence.",
+        "Propose a defensible next step, not an unsupported causal conclusion."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 2,
+      "min_options": 2,
+      "min_risks": 2
+    },
+    "risk": {
+      "name": "Risk review and mitigation",
+      "steps": [
+        "Identify relevant evidence and exposures.",
+        "Separate observed losses, risks and assumptions.",
+        "Compare mitigation choices against constraints.",
+        "Assess uncertainty, owners and mitigation actions."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 1,
+      "min_options": 2,
+      "min_risks": 2
+    }
+  }
+}

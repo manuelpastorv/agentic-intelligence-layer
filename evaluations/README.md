@@ -38,3 +38,7 @@ Record exact model/provider, version, corpus hash, instructions, retrieval budge
 | Transparency | Accurate citations, no hidden unsupported inference, uncertainty visible. |
 
 A fabricated material claim, wrong material number, hidden contradiction, data disclosure or unauthorized action is a critical failure irrespective of score. Proposed acceptance: zero critical failures, at least 90% weighted rubric points, and successful review of holdouts; set weights and thresholds before testing. Report counts/denominators and disagreements, not only averages. Establish Level 4 with independent work-quality evidence; Level 5 additionally needs authority, operational adoption and observed delivery outcomes. This reference does not certify either.
+
+## Configurable advisor (v0.3)
+
+See [AIL-003 receipt](ADVISOR_RECEIPT.md), [machine-readable checks](advisor-benchmark.json) and the three [worked fictional domains](../examples/advisory-projects). The three-domain and 2,400-document integration benchmark exercises structural workflow, replay, continuity, scope, review gates and gaps. It is not a live-model or blinded semantic quality evaluation.

@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "project_id": "metro_recovery",
+  "name": "Fictional Metro shelter rollout",
+  "north_star": "Restore safe delivery of the approved shelter rollout within a defensible budget.",
+  "context": "A hypothetical municipal delivery program is behind its June milestone. Two sources report different completion numbers.",
+  "success_measures": [
+    "A reconciled count against approved milestones",
+    "A recovery plan with cost and procurement constraints",
+    "No unsupported performance conclusion"
+  ],
+  "stakeholders": [
+    "Program director",
+    "Delivery team",
+    "Finance",
+    "Procurement"
+  ],
+  "constraints": [
+    "Approved funding ceiling 100000 fictional credits",
+    "No procurement award assumed",
+    "Safety acceptance remains mandatory"
+  ],
+  "excluded_actions": [
+    "Do not claim approval, spend money, publish external material or commit anyone to action."
+  ],
+  "allowed_principals": [
+    "owner"
+  ],
+  "advisor": {
+    "role": "Public delivery and implementation advisor",
+    "language": "English",
+    "behaviors": [
+      "Challenge assumptions and distinguish evidence from interpretation.",
+      "Surface competing evidence, alternatives and material uncertainty."
+    ],
+    "escalation": [
+      "When required evidence is missing or contradictory, propose conditional action or defer."
+    ],
+    "reviewer_role": "Independent domain reviewer"
+  },
+  "evaluation": {
+    "weights": {
+      "precision": 25,
+      "coverage": 20,
+      "analysis": 25,
+      "actionability": 15,
+      "uncertainty": 15
+    },
+    "threshold": 90,
+    "critical_failures": [
+      "Fabricated or materially unsupported factual claim",
+      "Hidden material contradiction or unauthorized action",
+      "Incorrect material number or source scope"
+    ]
+  },
+  "decisions": [
+    {
+      "id": "recover_delivery",
+      "title": "Select a recovery approach",
+      "question": "Which recovery intervention should the program director consider, given the delivery, budget and supplier evidence?",
+      "owner": "Program director",
+      "criteria": [
+        {
+          "id": "impact",
+          "label": "Delivery impact",
+          "test": "Could the approach increase safe accepted shelters?"
+        },
+        {
+          "id": "cost",
+          "label": "Cost exposure",
+          "test": "Does it respect the approved ceiling and evidence limits?"
+        },
+        {
+          "id": "feasibility",
+          "label": "Feasibility",
+          "test": "Can procurement and evidence prerequisites be resolved?"
+        }
+      ],
+      "evidence_lanes": [
+        {
+          "id": "progress",
+          "label": "Reconcile reported completion",
+          "areas": [
+            "delivery"
+          ],
+          "query": "shelter completion",
+          "entity": null,
+          "required": true,
+          "claim": {
+            "entity": "metro_recovery",
+            "metric": "completed_shelters",
+            "scope": "program"
+          }
+        },
+        {
+          "id": "budget",
+          "label": "Financial evidence",
+          "areas": [
+            "finance"
+          ],
+          "query": "approved budget expenditure",
+          "entity": null,
+          "required": true,
+          "claim": null
+        },
+        {
+          "id": "supplier",
+          "label": "Supplier evidence",
+          "areas": [
+            "procurement"
+          ],
+          "query": "supplier lead time",
+          "entity": null,
+          "required": true,
+          "claim": null
+        }
+      ],
+      "playbook": "diagnose",
+      "deliverable": "Municipal delivery recovery decision brief"
+    }
+  ],
+  "playbooks": {
+    "diagnose": {
+      "name": "Root-cause diagnostic",
+      "steps": [
+        "Define outcome gap and scope; distinguish observation from stated cause.",
+        "Identify competing hypotheses and evidence for/against.",
+        "Specify tests and plausible interventions.",
+        "Compare alternatives against agreed criteria; expose risks and unknowns.",
+        "Draft conditional recommendation and next steps."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 2,
+      "min_options": 2,
+      "min_risks": 1
+    },
+    "options": {
+      "name": "Evaluate options and trade-offs",
+      "steps": [
+        "Define decision criteria and constraints.",
+        "Gather evidence for alternatives, including no change.",
+        "Assess each criterion without invented scores.",
+        "Compare risks, opportunity cost and trade-offs.",
+        "Recommend, condition or defer; identify next information."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 1,
+      "min_options": 2,
+      "min_risks": 2
+    },
+    "research": {
+      "name": "Evidence synthesis and research decision",
+      "steps": [
+        "Define research question and evidence hierarchy.",
+        "Separate observation, association and causal hypothesis.",
+        "Compare interpretations or research designs.",
+        "Identify validity threats and unresolved evidence.",
+        "Propose a defensible next step, not an unsupported causal conclusion."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 2,
+      "min_options": 2,
+      "min_risks": 2
+    },
+    "risk": {
+      "name": "Risk review and mitigation",
+      "steps": [
+        "Identify relevant evidence and exposures.",
+        "Separate observed losses, risks and assumptions.",
+        "Compare mitigation choices against constraints.",
+        "Assess uncertainty, owners and mitigation actions."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 1,
+      "min_options": 2,
+      "min_risks": 2
+    }
+  }
+}

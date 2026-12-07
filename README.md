@@ -1,14 +1,47 @@
 # Agentic Intelligence Layer
 
-**Beyond the Second Brain — make an organization’s accumulating knowledge queryable.**
+**Beyond AI as a Second Brain — build an AI-native intelligence layer for your projects.**
 
-**v0.2 introduces organization-wide intelligence:** one indexed corpus across departments, versioned originals, incremental updates, evidence, reviewed claims, and access-filtered query packets for any connected agent. Tested with 2,400 and 12,000 fictional documents.
+**v0.3 introduces the configurable advisory workflow:** define what your project wants to achieve, which decisions matter, how to analyze them and who reviews them. Your agent works from a source-bound task contract and returns a structured decision draft, not an autonomous decision.
+
+**v0.2 introduced organization-wide intelligence:** one indexed corpus across departments, versioned originals, incremental updates, evidence, reviewed claims, and access-filtered query packets for any connected agent. Tested with 2,400 and 12,000 fictional documents.
 
 A model-independent, cloneable methodology and runnable local reference for turning your own professional documents into a source-bound intelligence layer. Built for consultants, researchers, managers, founders and delivery teams.
 
 A second brain helps you remember; an intelligence layer helps you investigate, analyze, decide and prepare work with explicit evidence and acceptance boundaries.
 
 [Quick start](#try-it-in-five-commands) · [Use your own documents](#build-your-own-layer) · [Methodology](METHODOLOGY.md) · [Contract](CONTRACT.md) · [Case study](examples/synthetic-engagement/CASE_STUDY.md) · [Evaluation](evaluations/README.md)
+
+## Build your own advisor — start here
+
+Clone the template, then use the [single onboarding prompt](templates/ONBOARDING.md) with your preferred local coding agent. The agent helps shape the editable project profile, Decision Map and analytical playbooks. You determine the North Star, outcomes, sources, criteria and authority. The same project context works across sessions and model providers that can access the CLI.
+
+```sh
+git clone https://github.com/manuelpastorv/agentic-intelligence-layer.git
+cd agentic-intelligence-layer
+python3 -m ail advisor demo --example public-policy --workspace workspaces/demo-policy
+```
+
+Three hypothetical worked cases illustrate the difference between retrieval and decision support:
+
+| Example | Decision | Reference result |
+| --- | --- | --- |
+| [Policy/delivery](examples/advisory-projects/public-policy/sample-brief.md) | Recover program delivery | Conditional; 11 vs. 12 completed shelters, reconcile before reliance |
+| [Business](examples/advisory-projects/business/sample-brief.md) | Select launch strategy | Conditional; missing verified margin |
+| [Research](examples/advisory-projects/research/sample-brief.md) | Choose study design | Propose controlled-study planning, not a causal claim or recruitment approval |
+
+These demos validate authored synthetic drafts offline; they are not live LLM answers or expert-reviewed recommendations. Each demo creates a private workspace and outputs the exact brief path. For your project:
+
+```sh
+python3 -m ail advisor init --workspace workspaces/my-project
+python3 -m ail advisor onboarding
+# Configure profile, sources and policy with your agent and explicit owner review.
+python3 -m ail advisor benchmark --workspace workspaces/advisor-benchmark
+```
+
+The key loop: **project profile → indexed knowledge → Decision Map → task contract → agent analysis → evidence verification → human review/decision → reviewed learning**. Reuse the same organizational corpus by adding `--attach` when initializing the advisor. This is a starter for Codex, Claude Code or any agent with local CLI access, not a standalone reasoning model.
+
+[Advisor guide](docs/ADVISOR.md) · [AIL-003 contract](ADVISOR_CONTRACT.md) · [Acceptance evidence](evaluations/ADVISOR_RECEIPT.md)
 
 ## Try organization-wide intelligence
 

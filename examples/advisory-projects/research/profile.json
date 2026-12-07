@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "project_id": "learning_study",
+  "name": "Fictional Learning Study",
+  "north_star": "Choose a defensible next study design without overstating causal findings.",
+  "context": "A nonrandomized educational pilot reports different observed changes in two groups.",
+  "success_measures": [
+    "Preserve effect definitions and limitations",
+    "Avoid causal language without credible identification",
+    "Protect consent and independent review"
+  ],
+  "stakeholders": [
+    "Research lead",
+    "Methods reviewer",
+    "Data steward"
+  ],
+  "constraints": [
+    "Observational evidence only",
+    "No external publication or participant contact authorized",
+    "Follow-up requires ethics review"
+  ],
+  "excluded_actions": [
+    "Do not claim approval, spend money, publish external material or commit anyone to action."
+  ],
+  "allowed_principals": [
+    "owner"
+  ],
+  "advisor": {
+    "role": "Research design and evidence synthesis advisor",
+    "language": "English",
+    "behaviors": [
+      "Challenge assumptions and distinguish evidence from interpretation.",
+      "Surface competing evidence, alternatives and material uncertainty."
+    ],
+    "escalation": [
+      "When required evidence is missing or contradictory, propose conditional action or defer."
+    ],
+    "reviewer_role": "Independent domain reviewer"
+  },
+  "evaluation": {
+    "weights": {
+      "precision": 25,
+      "coverage": 20,
+      "analysis": 25,
+      "actionability": 15,
+      "uncertainty": 15
+    },
+    "threshold": 90,
+    "critical_failures": [
+      "Fabricated or materially unsupported factual claim",
+      "Hidden material contradiction or unauthorized action",
+      "Incorrect material number or source scope"
+    ]
+  },
+  "decisions": [
+    {
+      "id": "study_design",
+      "title": "Choose the next research approach",
+      "question": "Should the research team make a causal effectiveness claim now or pursue a controlled follow-up design?",
+      "owner": "Research lead",
+      "criteria": [
+        {
+          "id": "validity",
+          "label": "Internal validity",
+          "test": "Can the approach address selection and confounding?"
+        },
+        {
+          "id": "feasibility",
+          "label": "Feasibility",
+          "test": "Can it be planned with current information?"
+        },
+        {
+          "id": "ethics",
+          "label": "Ethical governance",
+          "test": "Does it respect consent and review requirements?"
+        }
+      ],
+      "evidence_lanes": [
+        {
+          "id": "results",
+          "label": "Reported outcome evidence",
+          "areas": [
+            "data"
+          ],
+          "query": "participants observed change",
+          "entity": null,
+          "required": true,
+          "claim": null
+        },
+        {
+          "id": "methods",
+          "label": "Study design limits",
+          "areas": [
+            "methods"
+          ],
+          "query": "nonrandom selection",
+          "entity": null,
+          "required": true,
+          "claim": null
+        },
+        {
+          "id": "governance",
+          "label": "Ethics conditions",
+          "areas": [
+            "governance"
+          ],
+          "query": "ethics consent review",
+          "entity": null,
+          "required": true,
+          "claim": null
+        }
+      ],
+      "playbook": "research",
+      "deliverable": "Research design decision brief"
+    }
+  ],
+  "playbooks": {
+    "diagnose": {
+      "name": "Root-cause diagnostic",
+      "steps": [
+        "Define outcome gap and scope; distinguish observation from stated cause.",
+        "Identify competing hypotheses and evidence for/against.",
+        "Specify tests and plausible interventions.",
+        "Compare alternatives against agreed criteria; expose risks and unknowns.",
+        "Draft conditional recommendation and next steps."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 2,
+      "min_options": 2,
+      "min_risks": 1
+    },
+    "options": {
+      "name": "Evaluate options and trade-offs",
+      "steps": [
+        "Define decision criteria and constraints.",
+        "Gather evidence for alternatives, including no change.",
+        "Assess each criterion without invented scores.",
+        "Compare risks, opportunity cost and trade-offs.",
+        "Recommend, condition or defer; identify next information."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 1,
+      "min_options": 2,
+      "min_risks": 2
+    },
+    "research": {
+      "name": "Evidence synthesis and research decision",
+      "steps": [
+        "Define research question and evidence hierarchy.",
+        "Separate observation, association and causal hypothesis.",
+        "Compare interpretations or research designs.",
+        "Identify validity threats and unresolved evidence.",
+        "Propose a defensible next step, not an unsupported causal conclusion."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 2,
+      "min_options": 2,
+      "min_risks": 2
+    },
+    "risk": {
+      "name": "Risk review and mitigation",
+      "steps": [
+        "Identify relevant evidence and exposures.",
+        "Separate observed losses, risks and assumptions.",
+        "Compare mitigation choices against constraints.",
+        "Assess uncertainty, owners and mitigation actions."
+      ],
+      "min_findings": 2,
+      "min_hypotheses": 1,
+      "min_options": 2,
+      "min_risks": 2
+    }
+  }
+}

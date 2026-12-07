@@ -1,0 +1,21 @@
+{
+  "areas": {
+    "data": [
+      "staff"
+    ],
+    "methods": [
+      "staff"
+    ],
+    "governance": [
+      "staff"
+    ]
+  },
+  "principals": {
+    "owner": [
+      "staff"
+    ],
+    "limited": []
+  },
+  "document_permissions": {},
+  "aliases": {}
+}

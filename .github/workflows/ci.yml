@@ -23,3 +23,5 @@ jobs:
           python -m ail render workspace/deliverables/budget.json
       - name: Organization-wide 2,400-document scale acceptance
         run: python -m ail org benchmark --documents 2400 --workspace workspaces/ci-org
+      - name: Configurable advisor acceptance (three domains and 2,400-document integration)
+        run: python -m ail advisor benchmark --workspace workspaces/ci-advisor
